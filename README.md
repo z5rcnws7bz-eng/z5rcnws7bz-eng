@@ -6,7 +6,7 @@ I built [AEGIS](https://github.com/z5rcnws7bz-eng/aegis) to test how reliably AI
 
 For [HemoDyn-AI v2](https://github.com/z5rcnws7bz-eng/HemoDyn-Ai-v2), I used SimVascular to model blood flow through narrowed arteries. On a simulated artery held out of training, the physics-guided model reduced axial velocity prediction error by about 26%. I presented this work at Temple’s undergraduate research symposium. [Read the preprint.](https://doi.org/10.5281/zenodo.24612716)
 
-[ClinToxDiscovery](https://github.com/z5rcnws7bz-eng/ClinToxDiscovery) started with a data audit. In 1,484 ClinTox records, I found 19 molecular structures with conflicting toxicity labels. I then compared four models to see how data curation, chemical splits, and repeated training changed their scores. [Read the manuscript.](https://github.com/z5rcnws7bz-eng/ClinToxDiscovery/blob/main/paper/ClinTox_Reliability_Manuscript.pdf)
+[ClinToxDiscovery](https://github.com/z5rcnws7bz-eng/Ai-Drug-Discovery-ClinTox) started with a data audit. In 1,484 ClinTox records, I found 19 molecular structures with conflicting toxicity labels. I then compared four models to see how data curation, chemical splits, and repeated training changed their scores. [Read the manuscript.](https://github.com/z5rcnws7bz-eng/Ai-Drug-Discovery-ClinTox/blob/main/paper/ClinTox_Reliability_Manuscript.pdf)
 
 I also founded [qevora](https://qevora.dev/), where I’m building a Mac app that brings sources, code, and writing into one research workspace. At Temple, I co-founded the Brain Exercise Initiative chapter, which brings guided reading and math exercises to older adults.
 
